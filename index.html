@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Application</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background-color: #4CAF50; color: white; padding: 15px; text-align: center; }
+        .products { display: flex; flex-wrap: wrap; padding: 10px; }
+        .product { border: 1px solid #ccc; margin: 10px; padding: 10px; flex: 1 0 30%; box-sizing: border-box; }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; position: relative; bottom: 0; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Interested Marketplace</h1>
+    </header>
+    <section class="products">
+        <div class="product">
+            <h2>Product 1</h2>
+            <p>Description of Product 1</p>
+            <p>Price: €10</p>
+            <button onclick="addToCart('Product 1', 10)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <h2>Product 2</h2>
+            <p>Description of Product 2</p>
+            <p>Price: €15</p>
+            <button onclick="addToCart('Product 2', 15)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <h2>Product 3</h2>
+            <p>Description of Product 3</p>
+            <p>Price: €20</p>
+            <button onclick="addToCart('Product 3', 20)">Add to Cart</button>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 Interested Marketplace. All Rights Reserved.</p>
+    </footer>
+    <script>
+        function addToCart(productName, productPrice) {
+            alert(productName + ' has been added to your cart for €' + productPrice);
+        }
+    </script>
+</body>
+</html>
